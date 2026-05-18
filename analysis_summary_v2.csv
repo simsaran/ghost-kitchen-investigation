@@ -1,0 +1,16 @@
+Metric,Value,Notes
+Total restaurants investigated,31,Uber Eats and DoorDash combined
+Ghost kitchen brands,25,80.6% of all restaurants investigated
+Real independent restaurants,6,19.4% of all restaurants investigated
+Unique ghost kitchen addresses,5,5 physical kitchens running 25 brands
+Average brands per ghost kitchen,5,Range is 3 to 6 brands per kitchen
+Most brands from one kitchen,6,Both GK-001 and GK-004
+Ghost kitchens that disclosed,0,0% disclosure rate to customers
+Real restaurants that disclosed,6,100% of real restaurants disclosed
+Average rating ghost kitchen brands,4.05,Based on all 25 ghost kitchen brands
+Average rating real restaurants,4.63,Based on all 6 real restaurants
+Average reviews ghost kitchen,221,Ghost kitchens have far fewer reviews
+Average reviews real restaurants,837,Real restaurants have 4x more reviews
+Most common ghost kitchen cuisine,Burgers,Appears in 3 of 5 ghost kitchens
+Platforms investigated,2,Uber Eats and DoorDash
+City investigated,Toronto,Downtown core

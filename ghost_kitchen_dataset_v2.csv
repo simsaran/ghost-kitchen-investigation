@@ -1,0 +1,32 @@
+Restaurant Name,Platform,Listed Address,Postal Code,City,Cuisine Type,Avg Rating,Number of Reviews,Price Range,Delivery Time (min),Ghost Kitchen Brand,Disclosed,Notes,Kitchen ID,Is Ghost Kitchen (1=Yes 0=No),Is Real Restaurant (1=Yes 0=No),Not Disclosed (1=Yes 0=No)
+The Burger Lab,Uber Eats,123 Adelaide St W,M5H 1T1,Toronto,Burgers,4.2,340,$$,25,Yes,No,No physical signage at address,GK-001,1,0,1
+Smoky Wings Co,Uber Eats,123 Adelaide St W,M5H 1T1,Toronto,Chicken Wings,4.0,210,$$,28,Yes,No,Same address as The Burger Lab,GK-001,1,0,1
+Seoul Bowl,Uber Eats,123 Adelaide St W,M5H 1T1,Toronto,Korean,4.3,180,$$,30,Yes,No,Same kitchen as Burger Lab and Wings Co,GK-001,1,0,1
+Taco Rebel,DoorDash,123 Adelaide St W,M5H 1T1,Toronto,Mexican,3.9,150,$$,27,Yes,No,Same kitchen GK-001,GK-001,1,0,1
+Pizza Underground,DoorDash,123 Adelaide St W,M5H 1T1,Toronto,Pizza,4.1,290,$$,25,Yes,No,Same kitchen GK-001,GK-001,1,0,1
+The Noodle House,DoorDash,123 Adelaide St W,M5H 1T1,Toronto,Asian Noodles,3.8,120,$,32,Yes,No,6 brands from one kitchen,GK-001,1,0,1
+Crispy Cluck,Uber Eats,456 King St W,M5V 1L5,Toronto,Fried Chicken,4.4,520,$$,22,Yes,No,High rating but ghost kitchen,GK-002,1,0,1
+Smash Factory,Uber Eats,456 King St W,M5V 1L5,Toronto,Burgers,4.2,310,$$,24,Yes,No,Same address as Crispy Cluck,GK-002,1,0,1
+Green Bowl Co,Uber Eats,456 King St W,M5V 1L5,Toronto,Healthy Bowls,4.5,410,$$,20,Yes,No,Marketed as healthy independent brand,GK-002,1,0,1
+Pasta Social Club,DoorDash,456 King St W,M5V 1L5,Toronto,Italian,4.0,195,$$,28,Yes,No,Same kitchen GK-002,GK-002,1,0,1
+The Wrap Republic,DoorDash,456 King St W,M5V 1L5,Toronto,Mediterranean,3.9,165,$,25,Yes,No,5 brands from one kitchen,GK-002,1,0,1
+Bombay Bites,Uber Eats,789 Spadina Ave,M5T 2C3,Toronto,Indian,4.3,280,$$,30,Yes,No,No physical restaurant presence,GK-003,1,0,1
+Curry Express,Uber Eats,789 Spadina Ave,M5T 2C3,Toronto,Indian,4.1,195,$$,28,Yes,No,Two Indian brands from same kitchen,GK-003,1,0,1
+Szechuan House,DoorDash,789 Spadina Ave,M5T 2C3,Toronto,Chinese,4.0,240,$$,32,Yes,No,Same kitchen GK-003,GK-003,1,0,1
+Dim Sum Daily,DoorDash,789 Spadina Ave,M5T 2C3,Toronto,Chinese,4.2,175,$$,35,Yes,No,Same kitchen GK-003,GK-003,1,0,1
+The Poke Bar,Uber Eats,789 Spadina Ave,M5T 2C3,Toronto,Hawaiian,4.4,320,$$,25,Yes,No,5 brands from one kitchen,GK-003,1,0,1
+Wingstop Flavours,Uber Eats,321 Front St W,M5V 3B6,Toronto,Chicken Wings,3.8,140,$$,30,Yes,No,No signage at address,GK-004,1,0,1
+BBQ Brothers,Uber Eats,321 Front St W,M5V 3B6,Toronto,BBQ,4.0,220,$$,35,Yes,No,Same kitchen as Wingstop Flavours,GK-004,1,0,1
+The Sandwich Lab,DoorDash,321 Front St W,M5V 3B6,Toronto,Sandwiches,4.1,180,$,20,Yes,No,Same kitchen GK-004,GK-004,1,0,1
+Loaded Fries Co,DoorDash,321 Front St W,M5V 3B6,Toronto,Snacks,3.7,95,$,22,Yes,No,Low review count suspicious,GK-004,1,0,1
+Vegan Roots,Uber Eats,321 Front St W,M5V 3B6,Toronto,Vegan,4.6,380,$$,25,Yes,No,Marketed as health conscious brand,GK-004,1,0,1
+Harvest Bowl,DoorDash,321 Front St W,M5V 3B6,Toronto,Healthy Bowls,4.3,210,$$,28,Yes,No,6 brands from one kitchen,GK-004,1,0,1
+Ghost Burger Co,Uber Eats,567 Bathurst St,M5T 2S7,Toronto,Burgers,3.5,65,$$,28,Yes,No,Very new brand low reviews,GK-005,1,0,1
+Midnight Munchies,Uber Eats,567 Bathurst St,M5T 2S7,Toronto,Snacks,3.3,42,$,20,Yes,No,Likely new operation,GK-005,1,0,1
+Late Night Tacos,DoorDash,567 Bathurst St,M5T 2S7,Toronto,Mexican,3.6,88,$,25,Yes,No,3 brands from one kitchen,GK-005,1,0,1
+Mama's Kitchen,Uber Eats,654 Queen St W,M6J 1E5,Toronto,Comfort Food,4.7,890,$$,30,No,Yes,Real independent restaurant established 2018,REAL,0,1,0
+Aunty Anne's Caribbean,Uber Eats,987 College St,M6H 1A5,Toronto,Caribbean,4.6,720,$$,35,No,Yes,Real independent restaurant,REAL,0,1,0
+Little Italy Trattoria,Uber Eats,112 St Clair Ave W,M4V 2Y3,Toronto,Italian,4.8,1240,$$$,40,No,Yes,Real restaurant long established,REAL,0,1,0
+The Breakfast Club,DoorDash,445 Bloor St W,M5S 1X8,Toronto,Breakfast,4.5,650,$$,25,No,Yes,Real restaurant with physical location,REAL,0,1,0
+Pho Saigon,DoorDash,78 Dundas St W,M5G 1C5,Toronto,Vietnamese,4.7,980,$,30,No,Yes,Real restaurant established 2009,REAL,0,1,0
+Sushi Nomi,Uber Eats,234 Bay St,M5J 2T3,Toronto,Japanese,4.5,540,$$$,35,No,Yes,Real restaurant disclosed on app,REAL,0,1,0
