@@ -52,7 +52,7 @@ I ordered from what I thought were different restaurants on the same night. They
 
 ## Live dashboard
 
-View the full Looker Studio dashboard here: [link]
+View the full Looker Studio dashboard here: https://datastudio.google.com/reporting/10476360-0907-4a52-aeec-33cb95c73df0
 
 ---
 
